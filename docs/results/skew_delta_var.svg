@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="390" viewBox="0 0 820 390">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;fill:#1f2937}.t{font-size:16px;font-weight:700}.s{font-size:12px;fill:#4b5563}.a{font-size:11px;fill:#4b5563}.v{font-size:11.5px;font-weight:700}</style>
+<rect width="820" height="390" fill="#ffffff" rx="8"/>
+<text x="78" y="28" class="t">Black-Scholes Delta vs Minimum-Variance Skew Delta (Heston, rho = -0.70)</text>
+<text x="78" y="47" class="s">Delta_MV = Delta_BS + Vega * (skew_beta / S) | Lower Hedging PnL Std Dev is better</text>
+<line x1="78" y1="328.0" x2="784" y2="328.0" stroke="#e5e7eb"/>
+<text x="70" y="332.0" text-anchor="end" class="a">$0.00</text>
+<line x1="78" y1="276.4" x2="784" y2="276.4" stroke="#e5e7eb"/>
+<text x="70" y="280.4" text-anchor="end" class="a">$0.10</text>
+<line x1="78" y1="224.8" x2="784" y2="224.8" stroke="#e5e7eb"/>
+<text x="70" y="228.8" text-anchor="end" class="a">$0.21</text>
+<line x1="78" y1="173.2" x2="784" y2="173.2" stroke="#e5e7eb"/>
+<text x="70" y="177.2" text-anchor="end" class="a">$0.31</text>
+<line x1="78" y1="121.6" x2="784" y2="121.6" stroke="#e5e7eb"/>
+<text x="70" y="125.6" text-anchor="end" class="a">$0.41</text>
+<line x1="78" y1="70.0" x2="784" y2="70.0" stroke="#e5e7eb"/>
+<text x="70" y="74.0" text-anchor="end" class="a">$0.52</text>
+<rect x="108.8" y="123.0" width="56.0" height="205.0" fill="#94a3b8" rx="4"/>
+<text x="136.8" y="117.0" text-anchor="middle" class="v" fill="#94a3b8">$0.412</text>
+<text x="136.8" y="348" text-anchor="middle" class="a">BS (0.00)</text>
+<rect x="226.5" y="140.9" width="56.0" height="187.1" fill="#2563eb" rx="4"/>
+<text x="254.5" y="134.9" text-anchor="middle" class="v" fill="#2563eb">$0.376</text>
+<text x="254.5" y="348" text-anchor="middle" class="a">-0.25</text>
+<rect x="344.2" y="146.7" width="56.0" height="181.3" fill="#059669" rx="4"/>
+<text x="372.2" y="140.7" text-anchor="middle" class="v" fill="#059669">$0.364</text>
+<text x="372.2" y="348" text-anchor="middle" class="a">-0.50</text>
+<rect x="461.8" y="139.2" width="56.0" height="188.8" fill="#2563eb" rx="4"/>
+<text x="489.8" y="133.2" text-anchor="middle" class="v" fill="#2563eb">$0.379</text>
+<text x="489.8" y="348" text-anchor="middle" class="a">-0.75</text>
+<rect x="579.5" y="130.8" width="56.0" height="197.2" fill="#2563eb" rx="4"/>
+<text x="607.5" y="124.8" text-anchor="middle" class="v" fill="#2563eb">$0.396</text>
+<text x="607.5" y="348" text-anchor="middle" class="a">-0.88</text>
+<rect x="697.2" y="109.4" width="56.0" height="218.6" fill="#2563eb" rx="4"/>
+<text x="725.2" y="103.4" text-anchor="middle" class="v" fill="#2563eb">$0.439</text>
+<text x="725.2" y="348" text-anchor="middle" class="a">-1.10</text>
+<text x="431.0" y="376" text-anchor="middle" class="a">Skew-Delta Adjustment Slope: skew_beta = d(sigma)/d(ln S)</text>
+<text x="20" y="199.0" transform="rotate(-90 20 199.0)" text-anchor="middle" class="a">Hedging PnL Std Dev ($)</text>
+</svg>
