@@ -10,10 +10,12 @@ Reproducible quantitative research on **implied volatility surface calibration (
   - Constrained Raw SVI enforcing Gatheral-Jacquier butterfly density $g(k) \ge 0$ and calendar monotonicity.
   - **Global SSVI (Gatheral & Jacquier, 2014)** enforcing Theorem 4.2 ($\eta(1+|\rho|) \le 2, \gamma \in (0, 0.5]$) across 5 maturities simultaneously, coupled directly to **Dupire (1994) local volatility** $\sigma_{\text{loc}}^2(k, T) = \partial_T w / g(k, T)$.
   - **Breeden-Litzenberger Risk-Neutral Density (RND)** extraction and live/offline **Deribit public options chain adapter** (`src/optvol/deribit.py`).
-- **Dynamic Hedging & Desk Risk**:
-  - Exact self-financing MTM accounting & Taylor/Greeks PnL attribution across **time-based**, **delta-band**, **Whalley-Wilmott optimal band**, and **Minimum-Variance Skew-Adjusted Delta** strategies.
+- **Dynamic Hedging, American Options & Desk Risk**:
+  - Exact self-financing MTM accounting & Taylor/Greeks PnL attribution across **time-based**, **delta-band**, **Whalley-Wilmott optimal band**, and **Minimum-Variance Skew-Adjusted Delta** strategies, plus a **3D Heston-Lewis term-structure repricer** (`heston_reprice.py`) verifying variance mean-reversion attenuation.
   - **Multi-instrument Delta-Gamma / Delta-Gamma-Vega hedging** using well-conditioned short-dated (Gamma) + longer-dated (Vega) hedge legs with underlying & option bid-ask spreads.
+  - **American Option Pricing (`american.py`)**: CRR Binomial Tree with Richardson extrapolation and early-exercise boundary $S^*(t)$ cross-checked against **Longstaff-Schwartz Monte Carlo (LSMC)** with Laguerre polynomial basis.
   - **Options MM 2D Spot × Vol Risk Stress Ladder** computing MTM PnL and live Greeks across a sticky-delta shocked grid.
+- **Research summary**: see [docs/RESEARCH_NOTE.md](docs/RESEARCH_NOTE.md) for a concise 2-page overview of methods and empirical findings.
 
 ---
 
