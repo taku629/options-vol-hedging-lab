@@ -1,5 +1,9 @@
 # options-vol-hedging-lab
 
+[![CI](https://github.com/taku629/options-vol-hedging-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/taku629/options-vol-hedging-lab/actions/workflows/ci.yml)
+![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Reproducible quantitative research on **implied volatility surface calibration (Raw SVI, Global SSVI, Hagan SABR)**, **static no-arbitrage & Dupire local volatility**, **dynamic single- and multi-instrument (Delta / Delta-Gamma / Delta-Gamma-Vega) hedging**, and **options market-maker 2D Spot × Vol risk management**.
 
 ## Highlights
